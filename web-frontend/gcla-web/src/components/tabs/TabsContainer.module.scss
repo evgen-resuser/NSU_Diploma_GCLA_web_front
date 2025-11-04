@@ -1,0 +1,30 @@
+.tabContainer {
+  display: grid;
+  grid-template-rows: 1fr 5fr;
+  height: 100%;
+  min-height: 0;
+}
+
+.tabContainerBottom {
+  display: grid;
+  grid-template-rows: 5fr 3rem;
+  overflow: auto;
+}
+
+.tabButtonsContainer {
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  height: 3em;
+
+  & > button {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+.tabContentWrapper {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}

@@ -1,0 +1,26 @@
+@use '@styles/variables' as *;
+
+.fileControlsContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: $simple-transition;
+  overflow: hidden;
+  height: 100%;
+}
+
+.uploadLogsButtonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex: 1
+}
+
+.collapsibleContent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  flex: 1
+}

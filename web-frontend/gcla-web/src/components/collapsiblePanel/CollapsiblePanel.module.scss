@@ -1,0 +1,43 @@
+@use '@styles/variables' as *;
+
+.collapsiblePanelContainer {
+  margin: 10px;
+}
+
+.iconContainer {
+  transition: $simple-transition;
+  rotate: -90deg;
+  margin: 0 10px;
+}
+
+.iconContainerOpen {
+  transition: $simple-transition;
+  rotate: 0;
+  margin: 0 10px;
+}
+
+.collapsiblePanel {
+  transition: $simple-transition;
+  padding: 0.5em;
+  overflow-y: auto;
+  height: 150px;
+}
+
+.collapsiblePanelClosed {
+  transition: $simple-transition;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.collapsibleButton {
+  width: 100%;
+  background: inherit;
+  border: none;
+  text-align: left;
+  height: 2em;
+
+  &:hover {
+    cursor: pointer;
+  }
+}

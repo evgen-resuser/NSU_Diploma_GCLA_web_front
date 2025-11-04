@@ -1,0 +1,61 @@
+@use '@styles/variables' as *;
+
+.sidePanel, .sidePanelClosed {
+  background: white;
+  border-right: $light_gray 1px solid;
+  transition: $simple-transition;
+  position: relative;
+  display: grid;
+}
+
+.sidePanel {
+  width: 400px;
+  box-shadow: 2px 0 10px $light_gray;
+  grid-template-rows: 50px 1fr 50px;
+}
+
+.sidePanelClosed {
+  width: 3vw;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  grid-template-rows: 1fr;
+}
+
+.sidePanelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px
+}
+
+.sidePanelCloseButton {
+  aspect-ratio: 1/1;
+  height: 30px;
+  background-color: white;
+  border: none;
+  border-radius: 50%;
+
+  &:hover {
+    background-color: $transparent_gray;
+    transition: $simple-transition;
+  }
+}
+
+.sidePanelOpenButton {
+  background-color: white;
+  border-radius: $panel-border-radius;
+  border: none;
+  height: 200px;
+  width: 100%;
+
+  &:hover {
+    background-color: $transparent_gray;
+    transition: $simple-transition;
+  }
+}
+
+.sidePanelChildrenContainer {
+  overflow-y: auto;
+  padding: 0 15px;
+}

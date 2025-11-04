@@ -1,0 +1,31 @@
+@use '@styles/variables' as *;
+
+.floatingButton {
+  position: absolute;
+  min-height: 50px;
+  min-width: 50px;
+  border: none;
+  border-radius: 15px;
+  z-index: 800;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: $simple-transition;
+
+  &:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    opacity: 1;
+  }
+
+  &:active {
+
+  }
+}
+
+.positionBottomLeft {
+  left: 20px;
+  bottom: 20px;
+}

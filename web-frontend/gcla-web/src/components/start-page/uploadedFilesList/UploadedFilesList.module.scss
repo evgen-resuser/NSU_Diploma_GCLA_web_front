@@ -1,0 +1,36 @@
+@use '@styles/variables' as *;
+
+.uploadedListContainer {
+  overflow: auto;
+}
+
+.noRecents {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: large;
+  color: $black;
+}
+
+.recentFileEntry {
+  margin: 0 1em 0.5em 1em;
+  padding: 0 0.5em;
+  height: 2em;
+  cursor: pointer;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: $simple-transition;
+  border: 1px solid $transparent_gray;
+
+  &:hover {
+    background: $transparent_gray;
+    transition-duration: 100ms;
+  }
+
+  &:active {
+    background: $primary-color-lighter;
+    color: $primary-color;
+  }
+}

@@ -1,0 +1,26 @@
+@use '@styles/variables' as *;
+
+.treeNode {
+  cursor: pointer;
+  height: 2em;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 5px;
+  padding: 0 15px;
+  transition: $simple-transition;
+
+  &:hover {
+    background-color: $transparent_gray;
+  }
+
+  &:active {
+    background-color: $primary-color-lighter;
+    color: $primary-color;
+  }
+}
+
+.treeFolderOpen {
+  margin-left: 22px;
+  border-left: $light_gray 1px solid;
+}

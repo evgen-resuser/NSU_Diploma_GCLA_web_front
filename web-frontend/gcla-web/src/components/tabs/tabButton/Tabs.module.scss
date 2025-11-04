@@ -1,0 +1,49 @@
+@use '@styles/variables' as *;
+
+.tabButton,.tabButtonActive {
+  margin: 5px 20px;
+  background: none;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+  font-family: $font;
+  font-size: 1em;
+  position: relative;
+  cursor: pointer;
+
+  &:hover {
+    background: $transparent_gray;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 2px;
+    transition: $simple-transition;
+    border-radius: 2px;
+  }
+}
+
+.tabButton {
+  color: $black;
+  transition: $simple-transition;
+
+  &::after {
+    width: 0;
+    background-color: $black;
+  }
+}
+
+.tabButtonActive {
+  color: $primary-color;
+  transition: $simple-transition;
+  font-weight: bolder;
+
+  &::after {
+    width: 80%;
+    background-color: $primary-color;
+  }
+}

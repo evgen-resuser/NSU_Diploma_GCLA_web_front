@@ -1,0 +1,3 @@
+exports.getTypesFromImage = () => {
+    return ["Image"];
+}

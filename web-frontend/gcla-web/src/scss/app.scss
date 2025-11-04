@@ -1,0 +1,9 @@
+@use "fonts" as *;
+@use "variables" as *;
+
+body {
+  font-family: $font;
+  background-color: $background;
+  min-height: 100vh;
+  display: grid;
+}

@@ -1,0 +1,15 @@
+@use '@styles/variables' as *;
+
+.noneActiveMetricScreen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: $black;
+  flex-direction: column;
+
+  & > span {
+    margin-bottom: 40px;
+  }
+}
+
+

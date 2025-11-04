@@ -1,0 +1,41 @@
+@use '@styles/variables' as *;
+
+.startPageContainer {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: $simple-transition;
+}
+
+.uploadModal {
+  background: $panel-background-color;
+  border-radius: $panel-border-radius;
+  display: grid;
+  grid-template-rows: 5fr 1fr;
+  height: 400px;
+  width: 500px;
+  box-shadow: 0 10px 20px $light_gray ;
+}
+
+.welcomeLabel {
+  color: $black;
+  margin: 1em;
+  font-size: 2em;
+  font-weight: bolder;
+}
+
+.actionsContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-self: center;
+  justify-content: end;
+  width: 95%;
+  border-top: $light_gray solid 1px;
+
+  button {
+    margin-right: 1.5em;
+  }
+}

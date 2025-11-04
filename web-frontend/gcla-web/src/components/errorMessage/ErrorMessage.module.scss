@@ -1,0 +1,47 @@
+@use '@styles/variables' as *;
+
+.errorMessageWrapper {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.errorMessageContainer {
+  display: flex;
+  align-items: center;
+}
+
+.errorMessageText {
+  display: flex;
+  flex-direction: column;
+  color: $black;
+}
+
+.errorMessageHeader {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.errorMessageReason {
+  font-size: 1.1rem;
+  color: $dark-gray;
+}
+
+.errorMessageDetails {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: $gray;
+}
+
+.errorMessageIcon {
+  margin-right: 50px;
+  aspect-ratio: 1/1;
+  width: 30vh;
+}
+
+.backButtonContainer {
+  margin-top: 40px;
+}
